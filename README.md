@@ -141,3 +141,7 @@ manuscript-placeholders draft.docx --docx-tables --docx-comments --docx-footnote
 ```
 
 DOCX body paragraphs remain the default. Optional structures identify XML part, table/row/cell/paragraph or comment/footnote IDs, plus character offsets within extracted paragraph text. Text files retain line positions. Reports explicitly list enabled/skipped optional structures; headers and footers are available with the 1.3.0 flags; endnotes are available with `--docx-endnotes`; 1.5.0 adds text boxes and bounded converter provenance. Historical 1.2.0 --ledger reads a version 1 items object keyed by finding fingerprint with open/resolved/ignored status and a private note. --ledger-output writes a new ledger preserving old entries. --baseline compares a previous fingerprinted JSON report. Fingerprints include source location, marker offset and marker text, so moved text can appear new. A missing marker does not prove an issue was resolved. Source manuscripts and existing outputs remain untouched.
+
+## Compare unresolved markers between manuscript drafts
+
+Run python -m manuscript_placeholders.handoff first.md second.md > draft-counts.json to compare per-section counts by category. The report includes headings but omits surrounding prose. Renamed sections appear separately.

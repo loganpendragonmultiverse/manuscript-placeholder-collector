@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased · December 14, 2026
+
+- Compare unresolved markers between manuscript drafts.
+
 ## 1.5.2
 
 - Respect explicit OOXML visibility on/off values and label hidden text as paragraph context.

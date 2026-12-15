@@ -55,3 +55,7 @@ Respect OOXML on/off values for explicit vanish properties. Disabled properties 
 ## Historical acceptance: v1.5.1
 
 The released v1.5.1 passed 111 source tests and the same 111 tests against its actual tag-built wheel, protected OS/Python CI and CodeQL, independent code review, public artifact digest checks and real non-root LibreOffice conversion with unchanged DOC/DOCX input hashes. These were regression and acceptance checks, not 111 distinct user journeys or physical-device certification. This records that historical release; it does not claim tag-built acceptance for a later candidate.
+
+## Compare unresolved markers between manuscript drafts
+
+Run python -m manuscript_placeholders.handoff first.md second.md > draft-counts.json to compare per-section counts by category. The report includes headings but omits surrounding prose. Renamed sections appear separately.
